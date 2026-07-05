@@ -1,5 +1,77 @@
 [
   {
+    "id": "deepseek-r1",
+    "name": "DeepSeek-R1",
+    "provider": "DeepSeek",
+    "description": "DeepSeek'in akıl yürütme (reasoning) yeteneklerine sahip devrimsel modeli. Karmaşık matematik, kodlama ve mantık problemlerinde OpenAI o1/o3 serisiyle yarışıyor.",
+    "releaseDate": "2026-01-20",
+    "parameters": "671B (MoE)",
+    "isFree": true,
+    "freeTier": "DeepSeek platformunda günlük limitlerle ücretsiz, API'de inanılmaz ucuz",
+    "category": "chat",
+    "benchmarks": [
+      { "name": "MMLU", "score": 90.8, "source": "DeepSeek Paper", "date": "2026-01-20" },
+      { "name": "HumanEval", "score": 92.8, "source": "DeepSeek Paper", "date": "2026-01-20" },
+      { "name": "GSM8K", "score": 97.3, "source": "DeepSeek Paper", "date": "2026-01-20" }
+    ],
+    "tags": ["reasoning", "open-source", "coding", "math"],
+    "websiteUrl": "https://chat.deepseek.com"
+  },
+  {
+    "id": "claude-3-7-sonnet",
+    "name": "Claude 3.7 Sonnet",
+    "provider": "Anthropic",
+    "description": "Anthropic'in hem standart hızlı yanıt hem de entegre 'düşünme/akıl yürütme' (reasoning) modunu destekleyen ilk hibrid modeli. Kodlama ve sistem mimarisinde lider.",
+    "releaseDate": "2026-02-24",
+    "parameters": "Bilinmiyor",
+    "isFree": true,
+    "freeTier": "Claude.ai web arayüzünde günlük sınırlı kullanım",
+    "category": "chat",
+    "benchmarks": [
+      { "name": "MMLU", "score": 91.5, "source": "Anthropic Blog", "date": "2026-02-24" },
+      { "name": "HumanEval", "score": 94.2, "source": "Anthropic Blog", "date": "2026-02-24" },
+      { "name": "GSM8K", "score": 96.8, "source": "Anthropic Blog", "date": "2026-02-24" }
+    ],
+    "tags": ["hybrid", "reasoning", "coding", "agentic"],
+    "websiteUrl": "https://claude.ai"
+  },
+  {
+    "id": "gpt-4-5",
+    "name": "GPT-4.5",
+    "provider": "OpenAI",
+    "description": "OpenAI'nin bilgi birikimi, nüans anlama ve çoklu dil yeteneklerinde çığır açan en büyük genel amaçlı modeli. Sıfır gecikmeli hızlı ve derinlikli yanıtlar.",
+    "releaseDate": "2025-12-18",
+    "parameters": "Bilinmiyor",
+    "isFree": false,
+    "freeTier": "ChatGPT Plus abonelerine özel",
+    "category": "chat",
+    "benchmarks": [
+      { "name": "MMLU", "score": 91.2, "source": "OpenAI Announcement", "date": "2025-12-18" },
+      { "name": "HumanEval", "score": 90.5, "source": "OpenAI Announcement", "date": "2025-12-18" },
+      { "name": "GSM8K", "score": 94.0, "source": "OpenAI Announcement", "date": "2025-12-18" }
+    ],
+    "tags": ["knowledge", "multilingual", "creative"],
+    "websiteUrl": "https://chat.openai.com"
+  },
+  {
+    "id": "gemini-2-5-pro",
+    "name": "Gemini 2.5 Pro",
+    "provider": "Google DeepMind",
+    "description": "Google'ın 2 milyon token devasa bağlam penceresine (context window) sahip gelişmiş pro modeli. Çoklu ortam (video, ses, görsel) ve uzun döküman analizinde rakipsiz.",
+    "releaseDate": "2026-03-10",
+    "parameters": "Bilinmiyor",
+    "isFree": true,
+    "freeTier": "Google AI Studio üzerinden günlük ücretsiz kotalarla kullanım",
+    "category": "chat",
+    "benchmarks": [
+      { "name": "MMLU", "score": 89.7, "source": "Google DeepMind", "date": "2026-03-10" },
+      { "name": "HumanEval", "score": 91.8, "source": "Google DeepMind", "date": "2026-03-10" },
+      { "name": "GSM8K", "score": 95.1, "source": "Google DeepMind", "date": "2026-03-10" }
+    ],
+    "tags": ["multimodal", "huge-context", "analysis"],
+    "websiteUrl": "https://aistudio.google.com"
+  },
+  {
     "id": "gpt-4o-mini",
     "name": "GPT-4o mini",
     "provider": "OpenAI",
@@ -70,6 +142,24 @@
     ],
     "tags": ["open-source", "coding", "powerful"],
     "websiteUrl": "https://chat.deepseek.com"
+  },
+  {
+    "id": "llama-3-3-70b",
+    "name": "Llama 3.3 70B",
+    "provider": "Meta",
+    "description": "Meta'nın son teknoloji açık kaynaklı modeli. Llama 3 70B modeline kıyasla çok daha yüksek doğruluk ve güncellik sağlar.",
+    "releaseDate": "2025-12-05",
+    "parameters": "70B",
+    "isFree": true,
+    "freeTier": "Açık kaynak, her yerde ücretsiz kullanım",
+    "category": "chat",
+    "benchmarks": [
+      { "name": "MMLU", "score": 88.6, "source": "Meta AI Blog", "date": "2025-12-05" },
+      { "name": "HumanEval", "score": 89.0, "source": "Meta AI Blog", "date": "2025-12-05" },
+      { "name": "GSM8K", "score": 92.5, "source": "Meta AI Blog", "date": "2025-12-05" }
+    ],
+    "tags": ["open-source", "community", "meta"],
+    "websiteUrl": "https://llama.meta.com"
   },
   {
     "id": "llama-3-70b",
