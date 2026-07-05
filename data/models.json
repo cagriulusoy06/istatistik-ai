@@ -1,0 +1,173 @@
+[
+  {
+    "id": "gpt-4o-mini",
+    "name": "GPT-4o mini",
+    "provider": "OpenAI",
+    "description": "OpenAI'nin en uygun fiyatlı akıllı modeli. Geniş bilgi birikimi ve hızlı yanıt süresiyle öne çıkıyor.",
+    "releaseDate": "2025-07-01",
+    "parameters": "8B",
+    "isFree": true,
+    "freeTier": "ChatGPT ücretsiz sürümünde sınırsız kullanım",
+    "category": "chat",
+    "benchmarks": [
+      { "name": "MMLU", "score": 82.0, "source": "OpenAI Blog", "date": "2025-07-01" },
+      { "name": "HumanEval", "score": 87.1, "source": "OpenAI Blog", "date": "2025-07-01" },
+      { "name": "GSM8K", "score": 87.0, "source": "OpenAI Blog", "date": "2025-07-01" }
+    ],
+    "tags": ["multimodal", "fast", "popular"],
+    "websiteUrl": "https://chat.openai.com"
+  },
+  {
+    "id": "claude-3-5-haiku",
+    "name": "Claude 3.5 Haiku",
+    "provider": "Anthropic",
+    "description": "Anthropic'in hızlı ve uygun maliyetli modeli. Güvenlik odaklı yanıtlar sunar.",
+    "releaseDate": "2025-06-15",
+    "parameters": "Bilinmiyor",
+    "isFree": true,
+    "freeTier": "Claude.ai ücretsiz sürümünde sınırlı kullanım",
+    "category": "chat",
+    "benchmarks": [
+      { "name": "MMLU", "score": 85.0, "source": "Anthropic Blog", "date": "2025-06-15" },
+      { "name": "HumanEval", "score": 84.0, "source": "Anthropic Blog", "date": "2025-06-15" },
+      { "name": "GSM8K", "score": 88.5, "source": "Anthropic Blog", "date": "2025-06-15" }
+    ],
+    "tags": ["fast", "safe", "reliable"],
+    "websiteUrl": "https://claude.ai"
+  },
+  {
+    "id": "gemini-2-0-flash",
+    "name": "Gemini 2.0 Flash",
+    "provider": "Google DeepMind",
+    "description": "Google'ın en hızlı ve verimli modeli. Multimodal yetenekleriyle öne çıkıyor.",
+    "releaseDate": "2025-06-20",
+    "parameters": "Bilinmiyor",
+    "isFree": true,
+    "freeTier": "Gemini ücretsiz sürümünde 60 sorgu/dakika",
+    "category": "chat",
+    "benchmarks": [
+      { "name": "MMLU", "score": 83.5, "source": "Google Blog", "date": "2025-06-20" },
+      { "name": "HumanEval", "score": 86.0, "source": "Google Blog", "date": "2025-06-20" },
+      { "name": "GSM8K", "score": 89.2, "source": "Google Blog", "date": "2025-06-20" }
+    ],
+    "tags": ["multimodal", "fast", "google"],
+    "websiteUrl": "https://gemini.google.com"
+  },
+  {
+    "id": "deepseek-v3",
+    "name": "DeepSeek-V3",
+    "provider": "DeepSeek",
+    "description": "DeepSeek'in en güçlü açık kaynak modeli. Kod ve mantık görevlerinde üstün performans.",
+    "releaseDate": "2025-07-02",
+    "parameters": "671B (MoE)",
+    "isFree": true,
+    "freeTier": "Tamamen ücretsiz, sınırsız kullanım",
+    "category": "chat",
+    "benchmarks": [
+      { "name": "MMLU", "score": 88.5, "source": "DeepSeek Blog", "date": "2025-07-02" },
+      { "name": "HumanEval", "score": 92.0, "source": "DeepSeek Blog", "date": "2025-07-02" },
+      { "name": "GSM8K", "score": 91.0, "source": "DeepSeek Blog", "date": "2025-07-02" }
+    ],
+    "tags": ["open-source", "coding", "powerful"],
+    "websiteUrl": "https://chat.deepseek.com"
+  },
+  {
+    "id": "llama-3-70b",
+    "name": "Llama 3 70B",
+    "provider": "Meta",
+    "description": "Meta'nın açık kaynaklı güçlü modeli. Topluluk tarafından yaygın olarak kullanılıyor.",
+    "releaseDate": "2025-05-10",
+    "parameters": "70B",
+    "isFree": true,
+    "freeTier": "Açık kaynak, her yerde ücretsiz kullanım",
+    "category": "chat",
+    "benchmarks": [
+      { "name": "MMLU", "score": 82.0, "source": "Meta Blog", "date": "2025-05-10" },
+      { "name": "HumanEval", "score": 81.0, "source": "Meta Blog", "date": "2025-05-10" },
+      { "name": "GSM8K", "score": 83.0, "source": "Meta Blog", "date": "2025-05-10" }
+    ],
+    "tags": ["open-source", "community", "meta"],
+    "websiteUrl": "https://llama.meta.com"
+  },
+  {
+    "id": "mistral-large-2",
+    "name": "Mistral Large 2",
+    "provider": "Mistral AI",
+    "description": "Mistral'in en büyük modeli. Çok dilli yetenekleri ve kod performansıyla öne çıkıyor.",
+    "releaseDate": "2025-06-01",
+    "parameters": "123B",
+    "isFree": false,
+    "freeTier": "Le Chat'te sınırlı ücretsiz kullanım",
+    "category": "chat",
+    "benchmarks": [
+      { "name": "MMLU", "score": 84.0, "source": "Mistral Blog", "date": "2025-06-01" },
+      { "name": "HumanEval", "score": 85.0, "source": "Mistral Blog", "date": "2025-06-01" },
+      { "name": "GSM8K", "score": 86.0, "source": "Mistral Blog", "date": "2025-06-01" }
+    ],
+    "tags": ["multilingual", "coding", "europe"],
+    "websiteUrl": "https://chat.mistral.ai"
+  },
+  {
+    "id": "qwen-2-72b",
+    "name": "Qwen 2.5 72B",
+    "provider": "Alibaba Cloud",
+    "description": "Alibaba'nın açık kaynak modeli. Çincede ve mantık görevlerinde güçlü.",
+    "releaseDate": "2025-06-28",
+    "parameters": "72B",
+    "isFree": true,
+    "freeTier": "Açık kaynak, ücretsiz",
+    "category": "chat",
+    "benchmarks": [
+      { "name": "MMLU", "score": 85.0, "source": "Alibaba Blog", "date": "2025-06-28" },
+      { "name": "HumanEval", "score": 83.0, "source": "Alibaba Blog", "date": "2025-06-28" },
+      { "name": "GSM8K", "score": 87.0, "source": "Alibaba Blog", "date": "2025-06-28" }
+    ],
+    "tags": ["open-source", "multilingual", "chinese"],
+    "websiteUrl": "https://tongyi.aliyun.com"
+  },
+  {
+    "id": "codestral-2",
+    "name": "Codestral 2",
+    "provider": "Mistral AI",
+    "description": "Kod üretimi için özelleştirilmiş model. 80+ programlama dilinde yetkin.",
+    "releaseDate": "2025-07-04",
+    "parameters": "Bilinmiyor",
+    "isFree": true,
+    "freeTier": "Ücretsiz API token ile sınırlı kullanım",
+    "category": "code",
+    "benchmarks": [
+      { "name": "HumanEval", "score": 90.0, "source": "Mistral Blog", "date": "2025-07-04" },
+      { "name": "GSM8K", "score": 85.0, "source": "Mistral Blog", "date": "2025-07-04" }
+    ],
+    "tags": ["coding", "new", "developer"],
+    "websiteUrl": "https://codestral.mistral.ai"
+  },
+  {
+    "id": "flux-1-1-pro",
+    "name": "FLUX.1.1 Pro",
+    "provider": "Black Forest Labs",
+    "description": "En hızlı görsel üretim modeli. 4K kalitesinde görseller üretir.",
+    "releaseDate": "2025-06-30",
+    "parameters": "Bilinmiyor",
+    "isFree": true,
+    "freeTier": "Günlük 10 ücretsiz üretim",
+    "category": "image",
+    "benchmarks": [],
+    "tags": ["image-generation", "fast", "high-quality"],
+    "websiteUrl": "https://replicate.com/black-forest-labs/flux-1-1-pro"
+  },
+  {
+    "id": "stable-diffusion-3-5",
+    "name": "Stable Diffusion 3.5",
+    "provider": "Stability AI",
+    "description": "Açık kaynaklı görsel üretim modeli. Özelleştirilebilir ve geniş topluluk desteği.",
+    "releaseDate": "2025-06-25",
+    "parameters": "8B",
+    "isFree": true,
+    "freeTier": "Açık kaynak, tamamen ücretsiz",
+    "category": "image",
+    "benchmarks": [],
+    "tags": ["open-source", "image-generation", "community"],
+    "websiteUrl": "https://stability.ai"
+  }
+]

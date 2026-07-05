@@ -1,0 +1,69 @@
+name: Daily Data Update
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run scrapers
+        run: |
+          echo "Running data scrapers..."
+          node -e "
+            const { scrapeHuggingFace } = require('./src/lib/scrapers/huggingface');
+            const { scrapeLMSYS } = require('./src/lib/scrapers/lmsys');
+            const { scrapeGitHubTrending } = require('./src/lib/scrapers/github-trending');
+            const { scrapePricing } = require('./src/lib/scrapers/pricing');
+
+            async function run() {
+              try {
+                const models = await scrapeHuggingFace();
+                console.log('HuggingFace: ok');
+              } catch(e) { console.error('HuggingFace error:', e.message); }
+
+              try {
+                const benchmarks = await scrapeLMSYS();
+                console.log('LMSYS: ok');
+              } catch(e) { console.error('LMSYS error:', e.message); }
+
+              try {
+                const tools = await scrapeGitHubTrending();
+                console.log('GitHub: ok');
+              } catch(e) { console.error('GitHub error:', e.message); }
+
+              try {
+                const pricing = await scrapePricing();
+                console.log('Pricing: ok');
+              } catch(e) { console.error('Pricing error:', e.message); }
+            }
+            run();
+          "
+
+      - name: Build project to verify data
+        run: npm run build
+
+      - name: Commit and push changes
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/
+          git diff --staged --quiet || (git commit -m "chore: daily data update $(date +'%Y-%m-%d')" && git push)
