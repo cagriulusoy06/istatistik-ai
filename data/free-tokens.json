@@ -1,12 +1,39 @@
 [
   {
+    "modelId": "deepseek-r1",
+    "modelName": "DeepSeek-R1",
+    "provider": "DeepSeek",
+    "tokenAmount": "Günde 100+ mesaj ücretsiz (Platforma bağlı değişir)",
+    "rateLimit": "Web arayüzünde esnek limitler, API'de RPM: 60",
+    "features": ["Derin Akıl Yürütme (Thinking)", "Sınırsız standart sohbet", "Kod ve Matematik Uzmanı"],
+    "lastUpdated": "2026-07-05"
+  },
+  {
+    "modelId": "claude-3-7-sonnet",
+    "modelName": "Claude 3.7 Sonnet",
+    "provider": "Anthropic",
+    "tokenAmount": "Claude Free'de günlük 15-20 mesaj (Yoğunluğa göre)",
+    "rateLimit": "Sistem yoğunluğuna bağlı değişken limitler",
+    "features": ["Hibrid Düşünme (Thinking) Modu", "Gelişmiş Dosya & Kod Analizi", "Görsel ve Multimodal Yetenekler"],
+    "lastUpdated": "2026-07-05"
+  },
+  {
+    "modelId": "gemini-2-5-pro",
+    "modelName": "Gemini 2.5 Pro",
+    "provider": "Google DeepMind",
+    "tokenAmount": "AI Studio'da günlük 50 ücretsiz sorgu",
+    "rateLimit": "RPM: 2, TPM: 32.000",
+    "features": ["2 Milyon Context Window", "Video & Ses Girdisi", "Google Arama Entegrasyonu"],
+    "lastUpdated": "2026-07-05"
+  },
+  {
     "modelId": "gpt-4o-mini",
     "modelName": "GPT-4o mini",
     "provider": "OpenAI",
-    "tokenAmount": "ChatGPT Free'de sınırsız, API'de 500K token/dk",
-    "rateLimit": "ChatGPT'de rate limit yok, API'de RPM: 500",
+    "tokenAmount": "ChatGPT Free'de sınırsız kullanım",
+    "rateLimit": "Hızlı yanıt, rate limit yok",
     "features": ["Web arama", "Dosya yükleme", "Görsel anlama", "Sohbet geçmişi"],
-    "lastUpdated": "2025-07-05"
+    "lastUpdated": "2026-07-05"
   },
   {
     "modelId": "claude-3-5-haiku",
@@ -15,7 +42,7 @@
     "tokenAmount": "Claude Free'de 10 mesaj/3 saat",
     "rateLimit": "5 sorgu/dakika",
     "features": ["Web arama (sınırlı)", "Dosya yükleme", "Uzun bağlam"],
-    "lastUpdated": "2025-07-05"
+    "lastUpdated": "2026-07-05"
   },
   {
     "modelId": "gemini-2-0-flash",
@@ -24,7 +51,7 @@
     "tokenAmount": "60 sorgu/dakika ücretsiz",
     "rateLimit": "RPM: 60, TPM: 1.000.000",
     "features": ["Google entegrasyonu", "Multimodal", "Extensions", "Görsel üretim"],
-    "lastUpdated": "2025-07-05"
+    "lastUpdated": "2026-07-05"
   },
   {
     "modelId": "deepseek-v3",
@@ -33,34 +60,16 @@
     "tokenAmount": "500K token/gün ücretsiz",
     "rateLimit": "RPM: 60",
     "features": ["Sınırsız sohbet", "Kod çalıştırma", "Dosya yükleme"],
-    "lastUpdated": "2025-07-05"
+    "lastUpdated": "2026-07-05"
   },
   {
-    "modelId": "llama-3-70b",
-    "modelName": "Llama 3 70B",
+    "modelId": "llama-3-3-70b",
+    "modelName": "Llama 3.3 70B",
     "provider": "Meta",
-    "tokenAmount": "Sınırsız (açık kaynak, kendi hosting)",
-    "rateLimit": "Yok (kendi altyapınızda)",
-    "features": ["Tam kontrol", "Özelleştirme", "Fine-tuning"],
-    "lastUpdated": "2025-07-05"
-  },
-  {
-    "modelId": "mistral-large-2",
-    "modelName": "Mistral Large 2",
-    "provider": "Mistral AI",
-    "tokenAmount": "Le Chat'te 100 mesaj/gün",
-    "rateLimit": "RPM: 30 (API deneme)",
-    "features": ["Çoklu dil", "Web arama", "Kod çalıştırma"],
-    "lastUpdated": "2025-07-05"
-  },
-  {
-    "modelId": "qwen-2-72b",
-    "modelName": "Qwen 2.5 72B",
-    "provider": "Alibaba Cloud",
-    "tokenAmount": "Tongyi'de sınırsız, API'de 1M token/gün ücretsiz",
-    "rateLimit": "RPM: 100 (ücretsiz katman)",
-    "features": ["Çin Alzheimer", "Web arama", "Dosya yükleme"],
-    "lastUpdated": "2025-07-05"
+    "tokenAmount": "Sınırsız (Açık kaynak, her yerde ücretsiz)",
+    "rateLimit": "Yok (Lokal veya HuggingFace/Groq üzerinde ücretsiz)",
+    "features": ["Gelişmiş Mantık ve Doğruluk", "Lokal barındırma imkanı", "Türkçe ve çoklu dil desteği"],
+    "lastUpdated": "2026-07-05"
   },
   {
     "modelId": "codestral-2",
@@ -69,7 +78,7 @@
     "tokenAmount": "API'de 500 request/gün ücretsiz",
     "rateLimit": "RPM: 5 (ücretsiz)",
     "features": ["80+ dil desteği", "Fill-in-the-middle", "Kod tamamlama"],
-    "lastUpdated": "2025-07-05"
+    "lastUpdated": "2026-07-05"
   },
   {
     "modelId": "flux-1-1-pro",
@@ -78,15 +87,6 @@
     "tokenAmount": "Günlük 10 ücretsiz üretim",
     "rateLimit": "10 görsel/gün",
     "features": ["4K çözünürlük", "Hızlı üretim", "Text-to-image"],
-    "lastUpdated": "2025-07-05"
-  },
-  {
-    "modelId": "stable-diffusion-3-5",
-    "modelName": "Stable Diffusion 3.5",
-    "provider": "Stability AI",
-    "tokenAmount": "Sınırsız (açık kaynak)",
-    "rateLimit": "Yok",
-    "features": ["Yerel çalıştırma", "Fine-tuning", "Community modelleri"],
-    "lastUpdated": "2025-07-05"
+    "lastUpdated": "2026-07-05"
   }
 ]
